@@ -578,11 +578,16 @@ version = "0.7.2"
 dependencies = [
  "clap_complete",
  "clap_mangen",
+ "dnglab_capi",
  "dnglab_lib",
  "fern",
  "log",
  "tokio",
 ]
+
+[[package]]
+name = "dnglab_capi"
+version = "0.1.0"
 
 [[package]]
 name = "dnglab_lib"

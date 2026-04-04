@@ -15,6 +15,7 @@ fern = {version = "0.7", features = ["colored"]}
 log = "0.4"
 tokio = { version = "1.43.1", features = ["full"] }
 dnglab_lib = { path = "dnglab-lib" }
+dnglab_capi = { path = "dnglab-capi" }
 
 [build-dependencies]
 clap_mangen = "0.2.15"
